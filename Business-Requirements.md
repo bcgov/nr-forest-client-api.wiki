@@ -17,7 +17,7 @@ These requirements are driven by the FOM application, which is the first client 
 
 **Scenarios**
 
-_Look up a single Forest Client by ID:_ Given a specific forest client ID, return the forest client data. Note: FOM does not need the status code, but does need a boolean value representing whether or not the forest client is active.
+_Get Forest Client by ID:_ Given a specific forest client ID, return the forest client data. Note: FOM does not need the status code, but does need a boolean value representing whether or not the forest client is active.
 
 _Search Forest Clients by ID:_ Given a list of forest client IDs, return the forest client data for each of them. 
 
