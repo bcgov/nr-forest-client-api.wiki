@@ -9,6 +9,7 @@ Still in the "formative" stage, but here are our current assumptions:
 * GitHub actions for CI/CD (based on Greenfield pipeline project)
 * Set it up through the API Gateway
 
+
 [[images/ForestClientArchitecture.png]]
 
 Data Access Requirements
