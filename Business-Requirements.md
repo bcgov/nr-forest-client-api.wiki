@@ -8,7 +8,7 @@ These requirements are driven by the FOM application, which is the first client 
 * CLIENT_NAME
 * CLIENT_TYPE_CODE
 * CLIENT_STATUS_CODE
-* Dataset to be restricted by type code (list of type codes TBD)
+* Dataset MAY be restricted by type code (Chantelle thinks that the ultimate requirements for FOM will require all the forest client entities in some way.)
 
 **Scenarios**
 
