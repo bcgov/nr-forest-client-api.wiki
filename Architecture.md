@@ -1,6 +1,3 @@
-High-level Architecture
-===
-
 Still in the "formative" stage, but here are our current assumptions:
 
 * Running on OpenShift
@@ -11,6 +8,3 @@ Still in the "formative" stage, but here are our current assumptions:
 
 
 [[images/ForestClientArchitecture.png]]
-
-Data Access Requirements
-===
