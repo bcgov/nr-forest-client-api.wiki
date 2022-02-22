@@ -9,6 +9,7 @@
 | isActive | boolean | The value is 'true' if and only if the forest client status is 'Active' | Required |
 
 Underlying DB Table: https://www.for.gov.bc.ca/pscripts/isb/idd/Column.asp?Name=FOREST_CLIENT
+
 Type Code reference: https://www.for.gov.bc.ca/pscripts/isb/idd/ValidationCode.asp?Codename=CLIENT_TYPE_CODE
 
 # Operations
