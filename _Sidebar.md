@@ -6,4 +6,4 @@
 - [Architecture](https://github.com/bcgov/nr-forest-client-api/wiki/Architecture)
 - [Version History](https://github.com/bcgov/nr-forest-client-api/wiki/Version-History)
 - [Client Requirements](https://github.com/bcgov/nr-forest-client-api/wiki/Client-Requirements)
-
+- [FME Data Migration Tool](https://github.com/bcgov/nr-forest-client-api/wiki/Access-to-FME-through-GTS-(Geomatics-Terminal-Services)-virtual-desktop-via-Citrix)
