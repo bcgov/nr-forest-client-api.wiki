@@ -5,7 +5,7 @@
 1. Inside FME, could create readers and writers which represent the original database and the new database  
 1. Add reader: select readers from top menu bar -> add reader -> format select oracle non-spatial -> and add database connection, enter credentials -> add parameter, select the table name
 1. Once the reader is added, could click the front triangle to expand and see the table columns
-1. Add writer: select writers from top menu bar -> add writer -> 
+1. Add writer: select writers from top menu bar -> add writer -> format select postgressql
 
 Screenshots:  
 <img width="479" alt="Screen Shot 2022-09-27 at 4 55 00 PM" src="https://user-images.githubusercontent.com/23131735/192657752-3b205a5a-188f-40b2-84a5-ee07cdcf55a8.png">  
