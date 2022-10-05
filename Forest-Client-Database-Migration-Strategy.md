@@ -52,6 +52,7 @@
 
 **Question:**
 For applications which use forest client data, do they just have read access? or they have write access as well? which tables are they using?
+For external tables client are using, do we know which attribute it actually looks for?
 
 **Client Table Analysis**
 31 tables own by client 
