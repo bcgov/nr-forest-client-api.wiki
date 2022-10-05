@@ -55,19 +55,24 @@ For applications which use forest client data, do they just have read access? or
 
 **Client Table Analysis**
 
-Table name                            Used by which app/Access  
-FOREST_CLIENT                         CLIENT(select/insert/update), select only for all other apps    
-CLIENT_LOCATION                       CLIENT(select/insert/update), **HBS(select/update)**, select only for all other apps  
-CLIENT_STATUS_CODE                    CLIENT(select), CBR(select)  
-CLIENT_TYPE_CODE                      CLIENT(select), HBS(select)  
-CLIENT_ACRONYM                        select only for all apps  
-MAILING_PROVINCE_STATE                CLIENT(select)  
-RELATED_CLIENT                        CLIENT(select/insert/delete), FTA(select)  
-REGISTRY_COMPANY_TYPE_CODE            CLIENT(select)  
-FOR_CLI_AUDIT                         CLIENT(select/insert), FREP(select)  
-CLI_LOCN_AUDIT                        CLIENT(select/insert)  
-MAILING_CITY                          CLIENT(select)  
-CLIENT_TYPE_COMPANY_XREF              CLIENT(select)
-CLIENT_RELATIONSHIP_CODE              CLIENT(select)
-CLIENT_UPDATE_REASON                  CLIENT(select/insert)
-CLIENT_DOING_BUSINESS_AS              CLIENT(select)
+Table name                  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;          Used by which app/Access  
+FOREST_CLIENT               &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;          CLIENT(select/insert/update), select only for all other apps    
+CLIENT_LOCATION             &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;          CLIENT(select/insert/update), **HBS(select/update)**, select only for all other apps  
+CLIENT_STATUS_CODE          &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;          CLIENT(select), CBR(select)  
+CLIENT_TYPE_CODE            &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;          CLIENT(select), HBS(select)  
+CLIENT_ACRONYM              &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;          select only for all apps  
+MAILING_PROVINCE_STATE      &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;          CLIENT(select)  
+RELATED_CLIENT              &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;          CLIENT(select/insert/delete), FTA(select)  
+REGISTRY_COMPANY_TYPE_CODE  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;          CLIENT(select)  
+FOR_CLI_AUDIT               &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;          CLIENT(select/insert), FREP(select)  
+CLI_LOCN_AUDIT              &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;          CLIENT(select/insert)  
+MAILING_CITY                &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;          CLIENT(select)   
+CLIENT_TYPE_COMPANY_XREF    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;          CLIENT(select)  
+CLIENT_RELATIONSHIP_CODE    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;          CLIENT(select)  
+CLIENT_UPDATE_REASON        &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;          CLIENT(select/insert)  
+CLIENT_DOING_BUSINESS_AS    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;          CLIENT(select)  
+CLIENT_UPDATE_ACTION_CODE   &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;          CLIENT(select)  
+CLIENT_UPDATE_REASON_CODE   &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;          CLIENT(select)  
+ORG_UNIT                    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;          select only for all apps  
+MAX_CLIENT_NMBR             &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;          CLIENT(update)  
+
