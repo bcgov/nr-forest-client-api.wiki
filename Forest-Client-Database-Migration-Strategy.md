@@ -89,6 +89,6 @@ Missing CLIENT_AUDIT_CODE, EXTERNAL_CLIENT_REORG_RESULT, EXTERNAL_CLIENT_REORG_S
 | REGISTRY_COMPANY_TYPE_CODE | CLIENT(select) |
 | RELATED_CLIENT | CLIENT(select/insert/delete), FTA(select) |
 | REL_CLI_AUDIT | CLIENT(select/insert) |
-| CLIENT_ACRONYM | select only for all apps |
-| CLIEN| V_CLIENT_PUBLIC  | select only for all apps |  
+| CLIENT_ACRONYM | select only for all apps | 
+| V_CLIENT_PUBLIC  | select only for all apps |     
 
