@@ -58,7 +58,7 @@ For applications which use forest client data, do they just have read access? or
 | Table name                     | Used by which app/Access                                                          |
 | ------------------------------ | --------------------------------------------------------------------------------- |
 | FOREST_CLIENT                  | CLIENT(select/insert/update), select only for all other apps                      |
-| CLIENT_LOCATION | CLIENT(select/insert/update), **HBS(select/update)**, select only for all other apps |
+| **CLIENT_LOCATION** | CLIENT(select/insert/update), **HBS(select/update)**, select only for all other apps |
 | CLIENT_STATUS_CODE | CLIENT(select), CBR(select) |
 | CLIENT_TYPE_CODE | CLIENT(select), HBS(select) |
 | CLIENT_ACRONYM | select only for all apps |
@@ -76,7 +76,7 @@ For applications which use forest client data, do they just have read access? or
 | CLIENT_UPDATE_REASON_CODE | CLIENT(select) |
 | ORG_UNIT   | select only for all apps |
 | MAX_CLIENT_NMBR | CLIENT(update)  |
-| MOF_USER_ORG_DEFAULT | FTA(select/insert/update), select only for all other apps |  
+| **MOF_USER_ORG_DEFAULT** | **FTA(select/insert/update)**, select only for all other apps |  
 | V_CLIENT_PUBLIC  | select only for all apps |       
 | CLIENT_RELATIONSHIP_TYPE_XREF | CLIENT(select) |
 | CLIENT_CONTACT | CLIENT(select/insert/update), SCS(select), GAS2(select) |  
