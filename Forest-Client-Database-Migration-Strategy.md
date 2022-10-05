@@ -54,39 +54,41 @@
 For applications which use forest client data, do they just have read access? or they have write access as well? which tables are they using?
 For external tables client are using, do we know which attribute it actually looks for?
 
-**Client Table Analysis**
-31 tables own by client 
+**Client Table Analysis**  
+Missing CLIENT_AUDIT_CODE, EXTERNAL_CLIENT_REORG_RESULT, EXTERNAL_CLIENT_REORG_SYSTEM, NURSERY_LOCATION (external)  
+  
+31 tables below:
 
 | Table name                     | Used by which app/Access                                                          |
 | ------------------------------ | --------------------------------------------------------------------------------- |
-| FOREST_CLIENT                  | CLIENT(select/insert/update), select only for all other apps                      |
+| BUSINESS_CONTACT_CODE | CLIENT(select) |
+| CLIENT_ACTION_REASON_XREF | CLIENT(select) |
+| CLIENT_CONTACT | CLIENT(select/insert/update), SCS(select), GAS2(select) | 
+| CLIENT_DOING_BUSINESS_AS | CLIENT(select)  |
+| CLIENT_DOING_BUSINESS_AS_AUDIT | CLIENT(select) |
+| CLIENT_ID_TYPE_CODE | CLIENT(select)  |  
 | **CLIENT_LOCATION** | CLIENT(select/insert/update), **HBS(select/update)**, select only for all other apps |
+| CLIENT_RELATIONSHIP_CODE | CLIENT(select)  |
+| CLIENT_RELATIONSHIP_TYPE_XREF | CLIENT(select) |
 | CLIENT_STATUS_CODE | CLIENT(select), CBR(select) |
 | CLIENT_TYPE_CODE | CLIENT(select), HBS(select) |
-| CLIENT_ACRONYM | select only for all apps |
-| MAILING_PROVINCE_STATE | CLIENT(select) |
-| RELATED_CLIENT | CLIENT(select/insert/delete), FTA(select) |
-| REGISTRY_COMPANY_TYPE_CODE | CLIENT(select) |
-| FOR_CLI_AUDIT | CLIENT(select/insert), FREP(select) |
-| CLI_LOCN_AUDIT | CLIENT(select/insert) |
-| MAILING_CITY | CLIENT(select) |   
 | CLIENT_TYPE_COMPANY_XREF | CLIENT(select)  |
-| CLIENT_RELATIONSHIP_CODE | CLIENT(select)  |
-| CLIENT_UPDATE_REASON | CLIENT(select/insert) |  
-| CLIENT_DOING_BUSINESS_AS | CLIENT(select)  |
 | CLIENT_UPDATE_ACTION_CODE | CLIENT(select) |
+| CLIENT_UPDATE_REASON | CLIENT(select/insert) |  
 | CLIENT_UPDATE_REASON_CODE | CLIENT(select) |
-| ORG_UNIT   | select only for all apps |
-| MAX_CLIENT_NMBR | CLIENT(update)  |
-| **MOF_USER_ORG_DEFAULT** | **FTA(select/insert/update)**, select only for all other apps |  
-| V_CLIENT_PUBLIC  | select only for all apps |       
-| CLIENT_RELATIONSHIP_TYPE_XREF | CLIENT(select) |
-| CLIENT_CONTACT | CLIENT(select/insert/update), SCS(select), GAS2(select) |  
-| MAILING_COUNTRY | CLIENT(select) | 
-| CLIENT_ID_TYPE_CODE | CLIENT(select)  |   
-| BUSINESS_CONTACT_CODE | CLIENT(select) |  
-| REL_CLI_AUDIT | CLIENT(select/insert) |
 | CLI_CON_AUDIT | CLIENT(insert)  |
-| CLIENT_ACTION_REASON_XREF | CLIENT(select) |
-| CLIENT_DOING_BUSINESS_AS_AUDIT | CLIENT(select) |
+| CLI_LOCN_AUDIT | CLIENT(select/insert) |
+| FOREST_CLIENT  | CLIENT(select/insert/update), select only for all other apps |
+| FOR_CLI_AUDIT | CLIENT(select/insert), FREP(select) |
+| MAILING_CITY | CLIENT(select) |  
+| MAILING_COUNTRY | CLIENT(select) | 
+| MAILING_PROVINCE_STATE | CLIENT(select) |
+| MAX_CLIENT_NMBR | CLIENT(update)  |
+| **MOF_USER_ORG_DEFAULT (external table)** | **FTA(select/insert/update)**, select only for all other apps |  
+| ORG_UNIT (external table)  | select only for all apps |
+| REGISTRY_COMPANY_TYPE_CODE | CLIENT(select) |
+| RELATED_CLIENT | CLIENT(select/insert/delete), FTA(select) |
+| REL_CLI_AUDIT | CLIENT(select/insert) |
+| CLIENT_ACRONYM | select only for all apps |
+| CLIEN| V_CLIENT_PUBLIC  | select only for all apps |  
 
