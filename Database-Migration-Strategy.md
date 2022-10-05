@@ -20,8 +20,8 @@
 
 **Database Migration Options**
 
-**Case one:** If all the target users could switch to use the new CLIENT application, and related applications can read from the new postgres db
-  - 
+Case one: If all the target users could switch to use the new CLIENT application, and related applications can read from the new postgres db
+
 
 
 
