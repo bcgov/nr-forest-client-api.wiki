@@ -54,6 +54,7 @@
 For applications which use forest client data, do they just have read access? or they have write access as well? which tables are they using?
 
 **Client Table Analysis**
+31 tables own by client 
 
 | Table name                     | Used by which app/Access                                                          |
 | ------------------------------ | --------------------------------------------------------------------------------- |
