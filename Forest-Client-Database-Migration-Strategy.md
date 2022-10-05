@@ -25,20 +25,21 @@
   - Develop the new application, could transfer oracle data over to postgres for testing
   - Once application is ready to be published, transfer oracle data over to postgres again to get latest data
   - Will only use postgres for CLIENT in the future
-  - Synchronize data from oracle to postgres for external tables that not owned by CLIENT  
+  - Oracle -> Postgres for external tables that not owned by CLIENT
 - **Case two**: If all the target users could switch to use the new CLIENT application once we publish, some related applications still read from oracle db
-  - Create new ER Models in postgres
-  - Develop the new application, could transfer oracle data over to postgres for testing
-  - Once application is ready to be published, transfer oracle data over to postgres again to get latest data
-  - Will use postgres to add or update client in the future
-  - Sync the data from postgres back to oracle, so other applications can get the new data  
-  - Synchronize data from oracle to postgres for external tables that not owned by CLIENT
-- **Case three**: If we publish the new application, but not ready to retire the old application, or some related applications still write into oracle db
-  - Create new ER Models in postgres
-  - Develop the new application, could transfer oracle data over to postgres for testing
-  - Once our application is ready to be published, transfer oracle data over to postgres again to get latest data
+  - Same step as above
+  - Will use postgres to add or update client in the future, use oracle as read-only
+  - Postgres -> Oracle so other applications can get the new data  
+  - Oracle -> Postgres for external tables that not owned by CLIENT
+- **Case three**: If we publish the new application, but not ready to retire the old application
+  - Same step as above
   - While the old application is still in use, setup cron job to to check data difference daily, need to consider carefully which one has the "good" data
-  - Synchronize data from oracle to postgres for external tables that not owned by CLIENT
+  - Oracle -> Postgres for external tables that not owned by CLIENT
+- **Case four**: If all the target users could switch to use the new CLIENT application, but some related applications still read and write into oracle db. CLIENT_LOCATION could be updated by CLIENT and HBS, MOF_USER_ORG_DEFAULT (external) could be updated by FTA
+  - Same step as above
+  - Setup cron job to to check data difference daily for CLIENT_LOCATION table, need to think carefully 
+  - Postgres -> Oracle for other tables, so oracle can get the new data
+  - Oracle -> Postgres for external tables that not owned by CLIENT and the MOF_USER_ORG_DEFAULT table 
   
 **Database Migration Steps**
 - Copy data over initially (one-time), method:
