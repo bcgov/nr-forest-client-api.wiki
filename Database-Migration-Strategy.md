@@ -8,7 +8,20 @@
   - Cons: 
     - Take time to get full read/write access to the oracle db
     - If we want to improve the ER Model, hard to change the existing structure, might affect other tables and existing users
-- Create a new postgres db
+    - Expensive
+- Create and use a new postgres db
   - Pros:
     - Have full control of the db
-    - Could 
+    - Could improve the ER Model as we like
+  - Cons:
+    - Need to transfer data from oracle to postgres
+    - Need think about data synchronize
+
+
+**Database Migration Options**
+
+**Case one:** If all the target users could switch to use the new CLIENT application, and related applications can read from the new postgres db
+  - 
+
+
+
