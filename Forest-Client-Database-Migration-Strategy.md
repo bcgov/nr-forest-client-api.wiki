@@ -55,8 +55,8 @@ For applications which use forest client data, do they just have read access? or
 
 **Client Table Analysis**
 
-Table name                  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;          Used by which app/Access  
-FOREST_CLIENT               &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;          CLIENT(select/insert/update), select only for all other apps    
+Table name &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;&nbsp; &nbsp;          Used by which app/Access  
+FOREST_CLIENT &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;          CLIENT(select/insert/update), select only for all other apps    
 CLIENT_LOCATION             &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;          CLIENT(select/insert/update), **HBS(select/update)**, select only for all other apps  
 CLIENT_STATUS_CODE          &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;          CLIENT(select), CBR(select)  
 CLIENT_TYPE_CODE            &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;          CLIENT(select), HBS(select)  
