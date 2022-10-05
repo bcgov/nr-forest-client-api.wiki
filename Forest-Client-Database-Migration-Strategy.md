@@ -53,7 +53,7 @@
 
 **Question:**  
 For applications which use forest client data, do they just have read access? or they have write access as well? which tables are they using?  
-For external tables client are using, do we know which attribute it actually looks for?
+For external tables CLIENT are using, can we know how they are used? do we know which attribute in each table it actually looks for?
 
 **Client Table Analysis**  
 Missing CLIENT_AUDIT_CODE, EXTERNAL_CLIENT_REORG_RESULT, EXTERNAL_CLIENT_REORG_SYSTEM, NURSERY_LOCATION (external)  
