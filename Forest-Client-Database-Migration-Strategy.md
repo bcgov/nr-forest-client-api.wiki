@@ -16,6 +16,7 @@
   - Cons:
     - Need to transfer data from oracle to postgres
     - Need think about data synchronize
+    - Need to think about the tables that CLIENT is using but not owns
 
 
 **Database Migration Options**
