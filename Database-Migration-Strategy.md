@@ -37,12 +37,13 @@
   - While the old application is still in use, setup cron job to to check data difference daily, need to consider carefully which one has the "good" data
   
 **Database Migration Steps**
-- Copy data over initially 
-- Do data synchronize if need 
-
-**Database Migration Tools**
-- FME Desktop: desktop tools that is very powerful for data transferring, support renaming, restructuring, speed is fast
-- ora2pg: command line tools to copy oracle data to postgres, support simple data transfer 
+- Copy data over initially (one-time), method:
+  - FME Desktop: desktop tools that is very powerful for data transferring, support renaming, restructuring, speed is fast, but need to learn the tool
+  - ora2pg: command line tools to copy oracle data to postgres, support simple data transfer, but not that powerful, installation process is not very easy for new user who doesn't know this tool
+  - Plain function in nestjs: read from one database and do insert in another, have fully control of the data structure, but takes a lot of time
+- Do data synchronize if need, method:
+  - Plain function in nestjs: setup cron job daily to read from one database for any new/update record from yesterday, and do insert/update in another. We're not expecting a lot of new data everyday, so speed should be fine, but need to write code for each table
+  - FME Server with API: could support schedule jobs in openshift, but need to learn the FME Server, and how to do data merge with FME
 
 
 Question:
