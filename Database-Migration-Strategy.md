@@ -44,6 +44,7 @@
 - Do data synchronize if need, method:
   - Plain function in nestjs: setup cron job daily to read from one database for any new/update record from yesterday, and do insert/update in another. We're not expecting a lot of new data everyday, so speed should be fine, but need to write code for each table
   - FME Server with API: could support schedule jobs in openshift, but need to learn the FME Server, and how to do data merge with FME
+  - NATS: two way real time data synchronize tool, need to learn
 
 
 Question:
