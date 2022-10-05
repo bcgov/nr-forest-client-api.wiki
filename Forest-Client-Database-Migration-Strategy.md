@@ -65,8 +65,9 @@ MAILING_PROVINCE_STATE                CLIENT(select)
 RELATED_CLIENT                        CLIENT(select/insert/delete), FTA(select)  
 REGISTRY_COMPANY_TYPE_CODE            CLIENT(select)  
 FOR_CLI_AUDIT                         CLIENT(select/insert), FREP(select)  
-CLI_LOCN_AUDIT                        CLIENT(select/insert)
-
-
-
-
+CLI_LOCN_AUDIT                        CLIENT(select/insert)  
+MAILING_CITY                          CLIENT(select)  
+CLIENT_TYPE_COMPANY_XREF              CLIENT(select)
+CLIENT_RELATIONSHIP_CODE              CLIENT(select)
+CLIENT_UPDATE_REASON                  CLIENT(select/insert)
+CLIENT_DOING_BUSINESS_AS              CLIENT(select)
