@@ -54,10 +54,10 @@
   - [NATS](https://docs.nats.io/nats-concepts/overview): two way real time data synchronize tool, need to learn
 
 
-**Question:**  
-For applications which use forest client data, do they just have read access? or they have write access as well? which tables are they using?  
-For external tables CLIENT are using, can we know how they are used? do we know which attribute in each table it actually looks for?  
-If it's better to bring all tables own by CLIENT to postgres all at once? or bring as need?
+**Questions:**  
+- For applications which use forest client data, do they just have read access? or they have write access as well? which tables are they using?  
+- For external tables CLIENT are using, can we know how they are used? do we know which attribute in each table it actually looks for?  
+- If it's better to bring all tables own by CLIENT to postgres all at once? or bring as need?
 
 **Client Table Analysis**  
 Missing CLIENT_AUDIT_CODE, EXTERNAL_CLIENT_REORG_RESULT, EXTERNAL_CLIENT_REORG_SYSTEM, NURSERY_LOCATION (external)  
