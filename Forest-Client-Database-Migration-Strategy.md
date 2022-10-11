@@ -62,7 +62,7 @@
 - We don't have access to read external tables
 
 **Client Table Analysis**  
-Missing CLIENT_AUDIT_CODE, EXTERNAL_CLIENT_REORG_RESULT, EXTERNAL_CLIENT_REORG_SYSTEM, NURSERY_LOCATION (external)  
+Missing CLIENT_AUDIT_CODE, EXTERNAL_CLIENT_REORG_RESULT, EXTERNAL_CLIENT_REORG_SYSTEM, NURSERY_LOCATION (external, owns by SPAR)  
   
 31 tables below:
 
