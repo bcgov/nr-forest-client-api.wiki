@@ -19,7 +19,7 @@ Missing CLIENT_AUDIT_CODE, EXTERNAL_CLIENT_REORG_RESULT, EXTERNAL_CLIENT_REORG_S
   - Cons:
     - Need to transfer data from Oracle to Postgres
     - Need think about data synchronize
-    - Need to think about the tables that CLIENT is using but not owns
+    - Need to think about the tables that CLIENT is using but doesn't own
 
 
 **Database Migration Options**
