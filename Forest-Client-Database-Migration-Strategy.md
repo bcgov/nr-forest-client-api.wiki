@@ -68,13 +68,13 @@ Missing CLIENT_AUDIT_CODE, EXTERNAL_CLIENT_REORG_RESULT, EXTERNAL_CLIENT_REORG_S
 
 **Questions:**  
 - For applications which use forest client data, do they just have read access? or they have write access as well? which tables are they using?   
-    Power BI report only show the client table usage for the last 4 weeks, so far only found tables are read by other apps, no write access for other apps
+    Power BI report only shows the client table usage for the last 4 weeks. So far only found tables are read by other apps, no write access for other apps
 - For external tables CLIENT are using, can we know how they are used? do we know which attribute in each table it actually looks for?  
     They do read only, so we could get a proxy account to still read from Oracle
 - If it's better to bring all tables own by CLIENT to Postgres all at once? or bring as need? 
     Bring needed ones first
 - Why some table client only has select access?
-    Power BI report only show the client table usage for the last 4 weeks, so it could have other access in other time
+    Power BI report only shows the client table usage for the last 4 weeks, so it could have other access in other time
 - We don't have access to read external tables
     Could request a new proxy account for reading specific external tables
 
