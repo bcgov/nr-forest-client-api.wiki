@@ -1,4 +1,3 @@
-Missing CLIENT_AUDIT_CODE, EXTERNAL_CLIENT_REORG_RESULT, EXTERNAL_CLIENT_REORG_SYSTEM, NURSERY_LOCATION
 **Data Quality Issue**  
 <img width="576" alt="image" src="https://user-images.githubusercontent.com/23131735/194180260-0e3ea5ab-e470-4ef4-864c-07404202ebd5.png">
 <img width="678" alt="image" src="https://user-images.githubusercontent.com/23131735/194180270-41e390ec-7403-47b6-be43-90d0ec79ca1a.png">
