@@ -4,20 +4,20 @@ Missing CLIENT_AUDIT_CODE, EXTERNAL_CLIENT_REORG_RESULT, EXTERNAL_CLIENT_REORG_S
 <img width="678" alt="image" src="https://user-images.githubusercontent.com/23131735/194180270-41e390ec-7403-47b6-be43-90d0ec79ca1a.png">
 
 **Database options**
-- Stay with oracle
+- Stay with Oracle
   - Pros: 
     - No need to migrate data
     - Only need to manage one database
   - Cons: 
-    - Take time to get full read/write access to the oracle db
+    - Take time to get full read/write access to the Oracle db
     - If we want to improve the ER Model, hard to change the existing structure, it will affect other tables and existing users
     - Expensive
-- Create and use a new postgres db
+- Create and use a new Postgres db
   - Pros:
     - Have full control of the db
     - Could improve the ER Model as we like
   - Cons:
-    - Need to transfer data from oracle to postgres
+    - Need to transfer data from Oracle to Postgres
     - Need think about data synchronize
     - Need to think about the tables that CLIENT is using but not owns
 
@@ -25,32 +25,32 @@ Missing CLIENT_AUDIT_CODE, EXTERNAL_CLIENT_REORG_RESULT, EXTERNAL_CLIENT_REORG_S
 **Database Migration Options**
 - **Case one**: We publish the new application, but not ready to retire the old application 
     - not recommend, hard to manage two database behind
-- **Case two**: All the target users switch to use the new CLIENT application once we publish, and related applications switch to read from the new postgres db, or use forest client api 
+- **Case two**: All the target users switch to use the new CLIENT application once we publish, and related applications switch to read from the new Postgres db, or use forest client API 
     - ideal, but hard to promise
-- **Case three**: All the target users switch to use the new CLIENT application once we publish, but still have related applications read from oracle db
+- **Case three**: All the target users switch to use the new CLIENT application once we publish, but still have related applications read from Oracle db
     - very likey, will be our start point
-- **Case four**: All the target users switch to use the new CLIENT application, but some related applications still read and write into oracle db
+- **Case four**: All the target users switch to use the new CLIENT application, but some related applications still read and write into Oracle db
     - possible, but not very likely
     - check the Power BI report for client tables usage for last 4 weeks, not found any other application is writing into the client tables
     - if we could keep checking the client tables usage for the next 3 month
       - if still not found:
-        - when we publish the new app, disable all the write access for oracle client tables
-        - if break any app, we provide an api to them
+        - when we publish the new app, disable all the write access for Oracle client tables
+        - if break any app, we provide an API to them
         - this will be like case three
       - if found any:
         - it could be just 1 or 2 or a few tables, won't be too hard to do data sync
         - so it will be like case three, with some additional care for a certain tables
-        - for example: when write into postgres, write into oracle as well, so for that certain table, only bring data from oracle to postgres
+        - for example: when write into Postgres, write into Oracle as well, so for that certain table, only bring data from Oracle to Postgres
 
-**How We Work with Two Database**
-- Use postgres for new CLIENT application, read/write
-- Sync postgres data back to oracle, so keep oracle up to date 
-- For some external tables like ORG_UNIT, if still use them, could get a proxy account to read from oracle, or ask them to provide an api
+**How We Work with Two Databases**
+- Use Postgres for new CLIENT application, read/write
+- Sync Postgres data back to Oracle, so keep Oracle up to date 
+- For some external tables like ORG_UNIT, if still use them, could get a proxy account to read from Oracle, or ask them to provide an API
   
 **Database Migration Method**
 - Copy data over initially (one-time):
   - FME Desktop: desktop tools that is very powerful for data transferring, support renaming, restructuring, speed is fast, but need to learn the tool
-  - ora2pg: command line tools to copy oracle data to postgres, support simple data transfer, but not that powerful, installation process is not very easy for new user who doesn't know this tool
+  - ora2pg: command line tools to copy Oracle data to Postgres, support simple data transfer, but not that powerful, installation process is not very easy for new user who doesn't know this tool
   - Plain function in application: read from one database and do insert in another, have fully control of the data structure, but takes a lot of time
 - Do data synchronize if need:
   - Plain function in application: setup cron job daily to read from one database for any new/update record from yesterday, and do insert/update in another. We're not expecting a lot of new data everyday, so speed should be fine, but need to write code for each table
@@ -59,19 +59,19 @@ Missing CLIENT_AUDIT_CODE, EXTERNAL_CLIENT_REORG_RESULT, EXTERNAL_CLIENT_REORG_S
 
 
 **Our Next Steps** 
-(start based on case three, all users will use the new CLIENT application, all the rest related apps just read from oracle)
-- Start by creating the new ER Model in postgress for FOREST_CLIENT, CLIENT_TYPE_CODE, CLIENT_STATUS_CODE
-- Copy the oracle data into the postgres db using FME Desktop
+(start based on case three, all users will use the new CLIENT application, all the rest related apps just read from Oracle)
+- Start by creating the new ER Model in Postgress for FOREST_CLIENT, CLIENT_TYPE_CODE, CLIENT_STATUS_CODE
+- Copy the Oracle data into the Postgres db using FME Desktop
 - Keep regular development, and check the client table usages montly
-- Once get write access to oracle db, investigate method to sync data from postgres to oracle, very likely will be writing plain functions in our application 
+- Once get write access to Oracle db, investigate method to sync data from Postgres to Oracle, very likely will be writing plain functions in our application 
 
 
 **Questions:**  
 - For applications which use forest client data, do they just have read access? or they have write access as well? which tables are they using?   
     Power BI report only show the client table usage for the last 4 weeks, so far only found tables are read by other apps, no write access for other apps
 - For external tables CLIENT are using, can we know how they are used? do we know which attribute in each table it actually looks for?  
-    They do read only, so we could get a proxy account to still read from oracle
-- If it's better to bring all tables own by CLIENT to postgres all at once? or bring as need? 
+    They do read only, so we could get a proxy account to still read from Oracle
+- If it's better to bring all tables own by CLIENT to Postgres all at once? or bring as need? 
     Bring needed ones first
 - Why some table client only has select access?
     Power BI report only show the client table usage for the last 4 weeks, so it could have other access in other time
