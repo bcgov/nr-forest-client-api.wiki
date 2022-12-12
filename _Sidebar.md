@@ -8,3 +8,4 @@
 - [Client Requirements](https://github.com/bcgov/nr-forest-client-api/wiki/Client-Requirements)
 - [FME Data Migration Tool](https://github.com/bcgov/nr-forest-client-api/wiki/Access-to-FME-through-GTS-(Geomatics-Terminal-Services)-virtual-desktop-via-Citrix)
 - [Forest-Client-Database-Migration-Strategy](https://github.com/bcgov/nr-forest-client-api/wiki/Forest-Client-Database-Migration-Strategy)
+- [Config-API-Gateway](https://github.com/bcgov/nr-forest-client-api/wiki/Config-API-Services-Portal)
