@@ -7,12 +7,12 @@ This document introduces the steps to setup the [API Services Portal](https://ap
 3. Run this bash script configuration for Application on OpenShift Sliver Cluster  
   **Basic configuration of a single service and route:**
     ```
-    export NS="my_namespace"  // the namespace name created in step 1
+    export NS="my_namespace"  // the api-gateway namespace name created in step 1
     export NAME="my-service" // name how you want to call your api service, could be any
     echo "
     services:
     - name: $NAME
-      host: <name>.<ocp-namespace>.svc  // name is the service name of your openshift deployment config which runs your api application, ocp-namespace is your namespace
+      host: <name>.<ocp-namespace>.svc  // name is the service name of your openshift deployment config which runs your api application, ocp-namespace is your api-gateway namespace
       tags: [ ns.$NS.<env> ] // add env to the tags if have different deployment for different environment
       port: 80 // the port number of the service of your openshift deployment config which runs your api application
       protocol: http // depends on your protocal in openshift
