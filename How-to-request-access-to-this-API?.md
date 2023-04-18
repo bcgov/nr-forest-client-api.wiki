@@ -1,5 +1,3 @@
-# How to request access to this API?
-
 1. Go to the API Directory in the API Services Portal to find the Forest Client API and request an API key to get started
 2. Click `Forest Client API`
 3. Click on the button `Request Access`
