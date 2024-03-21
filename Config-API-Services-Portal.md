@@ -88,23 +88,24 @@ This document introduces the steps to setup the [API Services Portal](https://ap
 - Go to the put request `/namespace/{ns}/datasets`, try it out
 - Enter the ns name, which is the namespace you created in the api services portal
 - Update the request body, update the name, title, note to match your application, update the organization and organizationUnit to match your organization, an example as below:
+
   ```
-{
-  "name": "forest client",
-  "license_title": "Open Government Licence - British Columbia",
-  "security_class": "PUBLIC",
-  "view_audience": "Public",
-  "download_audience": "Public",
-  "record_publish_date": "2022-01-09",
-  "notes": "The Forest Client API provides users with information from the CLIENT database.\n\nCLIENT is the Ministry of Forest and Range's name and address system.\n\nClient is a legal entity that:\n\n- Qualifies to enter into a business relationship with the ministry\n- Applies to establish an account\n- Has been assessed a penalty under the Forest Act, or\n- Has an ongoing non-financial relationship with the ministry.\n\nFor further information, please visit our [wiki page](https://github.com/bcgov/nr-forest-client-api/wiki/Business-Context).\n\nBelow are the API URLs for the testing and production environments:\n\n[Testing](https://nr-forest-client-api-test.api.gov.bc.ca)\n\n[Production](https://nr-forest-client-api-prod.api.gov.bc.ca)",
-  "title": "Forest Client API",
-  "tags": [
-    "tag1",
-    "tag2"
-  ],
-  "organization": "ministry-of-forests",
-  "organizationUnit": "timber-pricing"
-}
+  {
+    "name": "forest client",
+    "license_title": "Open Government Licence - British Columbia",
+    "security_class": "PUBLIC",
+    "view_audience": "Public",
+    "download_audience": "Public",
+    "record_publish_date": "2022-01-09",
+    "notes": "The Forest Client API provides users with information from the CLIENT database.\n\nCLIENT is the Ministry of Forest and Range's name and address system.\n\nClient is a legal entity that:\n\n- Qualifies to enter into a business relationship with the ministry\n- Applies to establish an account\n- Has been assessed a penalty under the Forest Act, or\n- Has an ongoing non-financial relationship with the ministry.\n\nFor further information, please visit our [wiki page](https://github.com/bcgov/nr-forest-client-api/wiki/Business-Context).\n\nBelow are the API URLs for the testing and production environments:\n\n[Testing](https://nr-forest-client-api-test.api.gov.bc.ca)\n\n[Production](https://nr-forest-client-api-prod.api.gov.bc.ca)",
+    "title": "Forest Client API",
+    "tags": [
+      "tag1",
+      "tag2"
+    ],
+    "organization": "ministry-of-forests",
+    "organizationUnit": "timber-pricing"
+  }
   ```
 - Click "Execute", and this will add a sample dataset to allow a preview of the api
 - If want to delete the sample dataset, use the swagger again
