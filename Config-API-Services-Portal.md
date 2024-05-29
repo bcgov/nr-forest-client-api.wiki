@@ -92,7 +92,7 @@ This document introduces the steps to setup the [API Services Portal](https://ap
   ```
   {
     "name": "forest client",
-    "license_title": "Open Government Licence - British Columbia",
+    "license_title": "Access Only",
     "security_class": "HIGH-SENSITIVITY",
     "view_audience": "Government",
     "download_audience": "Government",
